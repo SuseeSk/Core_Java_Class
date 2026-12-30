@@ -11,14 +11,17 @@ interface Calculator{
 public class LambdaDemo {
     public static void main(String[] args) {
 
-        Calculator c = new Calculator() {
+        Calculator c = new Calculator()
+		{
             @Override
-            public void add(int a,int b) {
+            public void add(int a,int b)
+			{
                 System.out.println("Anonymous Result : " + (a+b));
             }
         };
 
-        Calculator c1 = (a,b) -> {
+        Calculator c1 = (a,b) ->
+		{
             System.out.println("Lambda Result : " + (a+b));
         };
 
@@ -27,4 +30,53 @@ public class LambdaDemo {
 
 
     }
+}
+
+class Employee {
+	private String name;
+	private int empId;
+	private int salary;
+
+	public Employee(String name, int empId, int salary) {
+		this.name = name;
+		this.empId = empId;
+		this.salary = salary;
+	}
+
+	public String getName() {
+		return name;
+	}
+
+	public void setName(String name) {
+		this.name = name;
+	}
+
+	public int getEmpId() {
+		return empId;
+	}
+
+	public void setEmpId(int empId) {
+		this.empId = empId;
+	}
+
+	public int getSalary() {
+		return salary;
+	}
+
+	public void setSalary(int salary) {
+		this.salary = salary;
+	}
+
+//	abstract int getSalary(Employee emp);
+}
+
+class Lambda
+{
+
+	public static void main(String[] args)
+	{
+		Employee e1 = new Employee("Suseendar",1001,50000);
+		Employee e2 = new Employee("Suseendar",1001,50000);
+		Employee e3 = new Employee("Suseendar",1001,50000);
+	}
 }
