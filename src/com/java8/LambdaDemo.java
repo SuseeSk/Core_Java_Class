@@ -35,9 +35,9 @@ public class LambdaDemo {
 class Employee {
 	private String name;
 	private int empId;
-	private int salary;
+	private double salary;
 
-	public Employee(String name, int empId, int salary) {
+	public Employee(int empId,String name, double salary) {
 		this.name = name;
 		this.empId = empId;
 		this.salary = salary;
@@ -59,7 +59,7 @@ class Employee {
 		this.empId = empId;
 	}
 
-	public int getSalary() {
+	public double getSalary() {
 		return salary;
 	}
 
@@ -70,13 +70,13 @@ class Employee {
 //	abstract int getSalary(Employee emp);
 }
 
-class Lambda
-{
-
-	public static void main(String[] args)
-	{
-		Employee e1 = new Employee("Suseendar",1001,50000);
-		Employee e2 = new Employee("Suseendar",1001,50000);
-		Employee e3 = new Employee("Suseendar",1001,50000);
-	}
-}
+//class Lambda
+//{
+//
+//	public static void main(String[] args)
+//	{
+//		Employee e1 = new Employee("Suseendar",1001,50000);
+//		Employee e2 = new Employee("Suseendar",1001,50000);
+//		Employee e3 = new Employee("Suseendar",1001,50000);
+//	}
+//}
